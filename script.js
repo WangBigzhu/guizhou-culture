@@ -1,0 +1,1 @@
+console.log("guizhou-culture 页面加载成功");
